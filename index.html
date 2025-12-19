@@ -20,11 +20,11 @@
       <h1>Mi Curriculum Vitae</h1>
     </header>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
-      <div class="container">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container d-flex justify-content-start gx-5">
         <a class="navbar-brand" href="#">Inicio</a>
         <button
-          class="navbar-toggler"
+          class="navbar-toggler ms-auto collapsed"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
@@ -52,28 +52,45 @@
 
     <!-- Sección de visión profesional -->
     <section class="container my-5">
-      <div class="row align-items-start">
-        <!-- Columna foto -->
-        <div class="col-md-4 text-center">
-          <img src="assets/img/foto.jpg" class="img-fluid rounded" alt="Foto" />
-        </div>
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <div class="row align-items-center">
+            <div class="col-md-4 text-center">
+              <img
+                src="assets/img/foto.jpg"
+                class="img-fluid rounded-circle mb-3 mb-md-0"
+                style="max-width: 200px"
+                alt="Foto"
+              />
+              <h3 class="card-title gx-5 mt-3">Ainil Sepulveda</h3>
+            </div>
 
-        <!-- Columna texto -->
-        <div class="col-md-8">
-          <h2>Visión profesional</h2>
-          <p>
-            Titulado de Diseño de Videojuegos con más de 2 años de experiencia
-            como desarrollador en diferentes compañías de aplicaciones, tanto
-            para para Windows y móviles. Durante mi trayectoria he podido
-            aprender y perfeccionar conocimientos que me han ayudado a construir
-            un perfil avanzado como Desarrollador en Unity
-          </p>
+            <div class="col-md-8">
+              <h2 class="card-title gx-5">Visión profesional</h2>
+              <p class="card-text">
+                Desarrollo experiencias interactivas y videojuegos enfocados en
+                educación, entretenimiento y realidad virtual.
+              </p>
+              <div class="row align-items-baseline mt-2 g-5">
+                <div class="col-md-4">
+                  <h5>🎮 Experiencia</h5>
+                  <p>+2 años desarrollando videojuegos y apps interactivas</p>
+                </div>
+                <div class="col-md-4">
+                  <h5>🧠 Especialización</h5>
+                  <p>Unity · C# · VR · AR · WebGL</p>
+                </div>
+                <div class="col-md-4">
+                  <h5>🚀 Enfoque</h5>
+                  <p>Videojuegos educativos y experiencias inmersivas</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-
-    
     <!-- jQuery (si el proyecto lo requiere) -->
     <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> -->
     <script src="./assets/js/jquery-3.7.1.min.js"></script>
