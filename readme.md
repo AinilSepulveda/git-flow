@@ -1,79 +1,67 @@
 
-# Plantilla Frontend V3 – HTML + Bootstrap + JavaScript Modular
+# CV Web – Ainil Sepúlveda
 
-Esta es la tercera versión de nuestra plantilla base para prácticas de desarrollo Frontend. Ofrece una estructura sencilla y escalable que incluye:
+## Descripción
+Este proyecto corresponde a un currículum vitae desarrollado como sitio web,
+utilizando únicamente HTML5, CSS y JavaScript. El objetivo es representar de
+forma clara, ordenada y escalable la información profesional, priorizando la
+legibilidad y la experiencia de navegación.
 
-- HTML5 semántico y estructurado  
-- Bootstrap 5.3 cargado desde CDN  
-- CSS externo para estilos personalizados  
-- JavaScript modular para mejor organización  
-- Arquitectura simple para desarrollo incremental  
+## Objetivo del proyecto
+El sitio fue diseñado no solo como un trabajo académico, sino como una base
+real para un CV web profesional, que pueda ser mantenido y actualizado en el
+tiempo conforme evolucione mi experiencia laboral.
 
-## Estructura de Carpetas
+## Estructura del proyecto
+El proyecto se organiza de forma modular, separando cada sección principal del
+CV en páginas HTML independientes.
 
-plantilla-v3/
-├── index.html
-├── readme.md
+/
+├── index.html              # Página de inicio (resumen profesional)
+├── experiencia.html        # Experiencia laboral completa
+├── educacion.html          # Formación académica
+├── habilidades.html        # Habilidades técnicas
+│
+├── css/
+│   └── main.css            # Estilos globales del sitio
+│
+├── js/
+│   └── main.js             # Scripts generales (opcional)
+│
 ├── assets/
-│ ├── css/
-│ │ └── style.css
-│ ├── fonts/
-│ ├── iconos/
-│ ├── img/
-│ └── js/
-│ ├── main.js
-│ └── modules/
-│ └── saludo.js
+│   └── img/                # Imágenes del sitio
+│
+└── components/
+    ├── navbar.html         # Barra de navegación reutilizable
+    └── footer.html         # Footer reutilizable
 
 
+## Navegación
 
-## Archivos Clave
+La navegación del sitio se realiza mediante enlaces entre páginas HTML,
+permitiendo un acceso claro y directo a cada sección del currículum. La página
+de inicio funciona como un resumen visual, desde donde se puede acceder a las
+secciones completas mediante tarjetas clickeables.
 
-### `index.html`
+## Tecnologías utilizadas
 
-Archivo principal HTML que incluye:
+HTML5
 
-- Bootstrap 5.3 vía CDN para diseño responsive  
-- Hoja de estilos propia (`style.css`)  
-- Script principal modular (`main.js`)  
+CSS3
 
-Ejemplo de inclusión de JavaScript modular:
+JavaScript
 
-<script type="module" src="assets/js/main.js"></script>
+Bootstrap 5
 
+No se utilizan frameworks de JavaScript ni backend, priorizando una
+implementación simple y comprensible.
 
-### `style.css`
+## Escalabilidad
 
-Define estilos base personalizables para:
+La estructura del proyecto permite:
 
-- Colores  
-- Tipografías  
-- Espaciados  
-- Layout general  
+Agregar nuevas secciones sin modificar la arquitectura base
 
-### `main.js`
+Reutilizar componentes comunes como el navbar y el footer
 
-Archivo de entrada para JavaScript. Importa módulos desde `/modules` para mantener el código organizado:
-
-import { saludar } from './modules/saludo.js';
-
-saludar('Bienvenid@ a la plantilla V3');
-
-
-
-### `saludo.js`
-
-Ejemplo de módulo reutilizable que muestra una función simple de saludo:
-
-export function saludar(nombre) {
-console.log(Hola ${nombre});
-}
-
-
-
-## Cómo usar esta plantilla
-
-- Abre `index.html` en tu navegador web.  
-- Abre la consola del navegador (F12) para ver mensajes de JavaScript.  
-- Personaliza HTML, CSS y JS según tus necesidades.  
-- Agrega más módulos en `assets/js/modules/` para funcionalidades adicionales.
+Migrar fácilmente a un entorno con backend o frameworks en el futuro
