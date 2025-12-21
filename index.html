@@ -12,7 +12,7 @@
       crossorigin="anonymous"
     />
 
-    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
   </head>
 
   <body>
@@ -20,11 +20,13 @@
       <h1>Mi Curriculum Vitae</h1>
     </header>
     <main>
-      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container d-flex justify-content-start gx-5">
-          <a class="navbar-brand" href="#" id="inicio">Ainil Sepulveda</a>
+      <!-- Start navbar se copia desde el navbar.html -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">Ainil Sepulveda</a>
+
           <button
-            class="navbar-toggler ms-auto collapsed"
+            class="navbar-toggler"
             type="button"
             data-bs-toggle="collapse"
             data-bs-target="#navbarNav"
@@ -34,26 +36,33 @@
           >
             <span class="navbar-toggler-icon"></span>
           </button>
+
           <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav">
+            <ul class="navbar-nav ms-auto">
               <li class="nav-item">
-                <a class="nav-link" href="#inicio">Inicio</a>
+                <a class="nav-link" href="/index.html">Inicio</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#experiencia">Experiencia</a>
+                <a class="nav-link" href="/assets/page/experience.html"
+                  >Experiencia</a
+                >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#educacion">Educación</a>
+                <a class="nav-link" href="/assets/page/education.html"
+                  >Educación</a
+                >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#habilidades">Habilidades</a>
+                <a class="nav-link" href="/assets/page/skills.html"
+                  >Habilidades</a
+                >
               </li>
             </ul>
           </div>
         </div>
       </nav>
 
-      <!-- El navbar se copia desde el navbar.html -->
+      <!-- END navbar se copia desde el navbar.html -->
       <section class="container my-5">
         <div class="card shadow-sm">
           <div class="card-body">
@@ -128,10 +137,9 @@
 
           <!-- Habilidades -->
           <div class="col-md-4">
-            <a href="#habilidades" class="text-decoration-none text-dark ">
+            <a href="#habilidades" class="text-decoration-none text-dark">
               <div class="card h-100 shadow-sm card card-link">
                 <div class="card-body">
-                  
                   <h5 class="card-title">Habilidades</h5>
                   <p class="card-text">
                     Unity, C#, VR, AR, WebGL, HTML5, JavaScript y CSS.
@@ -189,10 +197,10 @@
 
     <!-- jQuery (si el proyecto lo requiere) -->
     <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> -->
-    <script src="./assets/js/jquery-3.7.1.min.js"></script>
+    <script src="/assets/js/jquery-3.7.1.min.js"></script>
 
     <!-- JavaScript personalizado -->
-    <script src="./assets/js/main.js"></script>
+    <script src="/assets/js/main.js"></script>
 
     <!-- defer carga el script sin bloquear el HTML y lo ejecuta al finalizar el DOM -->
     <!-- <script src="./assets/js/main.js" defer></script> -->
